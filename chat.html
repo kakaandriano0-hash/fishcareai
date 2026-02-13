@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Chat - FishCare AI</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body class="page-chat">
+  <div class="header">
+    <div class="brand">
+      <div class="fish">🐟</div>
+      <div>
+        <h1>FishCare AI</h1>
+        <p>Konsultasi perikanan</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="btnCopy" class="btn">Copy</button>
+      <button id="btnExport" class="btn">Export</button>
+      <button id="btnClear" class="btn">Clear</button>
+      <button id="btnLogout" class="btn primary">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="shell">
+      <div class="shellTop">
+        <div class="userchip">
+          <div id="avatar" class="avatar">U</div>
+          <div>Halo, <b id="who">User</b></div>
+        </div>
+        <div class="small">Enter kirim • Shift+Enter baris baru</div>
+      </div>
+
+      <div id="chat" class="chatArea"></div>
+
+      <div class="composer">
+        <textarea id="prompt" placeholder="Tulis pertanyaan perikanan kamu..."></textarea>
+        <button id="btnSend" class="btn primary">Kirim</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>

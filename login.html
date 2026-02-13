@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Login - FishCare AI</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body class="page-login">
+  <div class="header">
+    <div class="brand">
+      <div class="fish">🐟</div>
+      <div>
+        <h1>FishCare AI</h1>
+        <p>Login untuk konsultasi perikanan</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="/">Home</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card authCard">
+      <h2>Login</h2>
+      <div class="small">Masukkan email & password.</div>
+
+      <div style="margin-top:12px; display:grid; gap:10px;">
+        <input id="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button id="btnLogin" class="btn primary">Login</button>
+      </div>
+
+      <div class="small" style="margin-top:12px">
+        Belum punya akun? <a href="/register.html">Daftar</a>
+      </div>
+      <div class="small">
+        Lupa password? <a href="/forgot.html">Reset password</a>
+      </div>
+
+      <div id="err" class="error"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

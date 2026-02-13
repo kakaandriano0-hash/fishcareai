@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Daftar - FishCare AI</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body class="page-register">
+  <div class="header">
+    <div class="brand">
+      <div class="fish">🐟</div>
+      <div>
+        <h1>FishCare AI</h1>
+        <p>Buat akun baru</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="/">Home</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card authCard">
+      <h2>Registrasi</h2>
+      <div class="small">Data akan disimpan ke database.</div>
+
+      <div style="margin-top:12px; display:grid; gap:10px;">
+        <input id="name" placeholder="Nama lengkap">
+        <input id="age" type="number" min="5" max="120" placeholder="Usia">
+        <input id="location" placeholder="Tempat tinggal">
+        <input id="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password (min 4 karakter)">
+        <button id="btnRegister" class="btn primary">Daftar</button>
+      </div>
+
+      <div class="small" style="margin-top:12px">
+        Sudah punya akun? <a href="/login.html">Login</a>
+      </div>
+
+      <div id="err" class="error"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

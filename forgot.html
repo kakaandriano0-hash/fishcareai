@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Reset Password - FishCare AI</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body class="page-forgot">
+  <div class="header">
+    <div class="brand">
+      <div class="fish">🐟</div>
+      <div>
+        <h1>FishCare AI</h1>
+        <p>Reset password (tanpa email OTP)</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="/login.html">Kembali Login</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card authCard">
+      <h2>Reset Password</h2>
+      <div class="small">
+        Masukkan <b>email yang terdaftar</b> dan <b>password baru</b>.
+      </div>
+
+      <div style="margin-top:12px; display:grid; gap:10px;">
+        <input id="email" placeholder="Email terdaftar">
+        <input id="pw" type="password" placeholder="Password baru (min 4 karakter)">
+        <button id="btnReset" class="btn primary">Ubah Password</button>
+      </div>
+
+      <div id="msg" class="small" style="margin-top:12px"></div>
+      <div id="err" class="error"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

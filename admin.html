@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin - FishCare AI</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body class="page-admin">
+  <div class="header">
+    <div class="brand">
+      <div class="fish">🐟</div>
+      <div>
+        <h1>FishCare AI Admin</h1>
+        <p>Kelola user & persona AI</p>
+      </div>
+    </div>
+    <div class="actions">
+      <div class="small" style="color:#e0f2fe">Admin: <b id="adminName">Admin</b></div>
+      <button id="btnLogout" class="btn primary">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="shell">
+      <div class="shellTop">
+        <div class="tabs">
+          <button id="tabPersona" class="tab active">AI Persona</button>
+          <button id="tabUsers" class="tab">Users</button>
+          <button id="tabChat" class="tab">Chat Admin</button>
+        </div>
+        <div class="small">Admin panel hanya muncul untuk role admin.</div>
+      </div>
+
+      <div style="padding:16px; display:grid; gap:16px;">
+        <!-- PERSONA -->
+        <section id="personaPanel" class="card">
+          <h3 style="margin:0 0 10px">System Persona (Prompt)</h3>
+          <textarea id="system_prompt" style="height:220px"></textarea>
+
+          <div class="grid2" style="margin-top:14px">
+            <div>
+              <div class="small"><b>Max Output Tokens</b></div>
+              <input id="max_tokens" type="number" min="32" max="4096" value="512"/>
+              <div id="mtHelp" class="small">Saat ini: 512</div>
+            </div>
+
+            <div>
+              <div class="small"><b>Temperature (0–1)</b></div>
+              <input id="temperature" type="number" step="0.01" min="0" max="1" value="0.35"/>
+              <div id="tempHelp" class="small">Saat ini: 0.35</div>
+            </div>
+          </div>
+
+          <div class="actions" style="margin-top:14px">
+            <button id="btnSavePersona" class="btn primary">Simpan Persona</button>
+            <div id="personaStatus" class="small">-</div>
+          </div>
+        </section>
+
+        <!-- USERS -->
+        <section id="usersPanel" class="card hidden">
+          <h3 style="margin:0 0 10px">Manajemen User</h3>
+          <div class="small" style="margin-bottom:12px">
+            Status <b>Nonaktif</b> membuat user tidak bisa login & chat.
+          </div>
+
+          <div style="overflow:auto; border:1px solid var(--border); border-radius:14px;">
+            <table class="table">
+             <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+            </thead>
+              <tbody id="usersBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- CHAT ADMIN -->
+        <section id="chatPanel" class="card hidden">
+          <h3 style="margin:0 0 10px">Chat Admin (Test Persona)</h3>
+
+          <div class="shell" style="margin-top:10px">
+            <div class="shellTop">
+              <div class="userchip">
+                <div id="adminAvatar" class="avatar">A</div>
+                <div>Halo, <b id="adminWho">Admin</b></div>
+              </div>
+              <div class="small">Enter kirim • Shift+Enter baris baru</div>
+            </div>
+
+            <div id="chat" class="chatArea"></div>
+
+            <div class="composer">
+              <textarea id="prompt" placeholder="Coba tanya: dosis garam untuk ikan lele stress?"></textarea>
+              <button id="btnSend" class="btn primary">Kirim</button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>
